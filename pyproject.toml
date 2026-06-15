@@ -1,0 +1,13 @@
+[project]
+name = "variable-clustering"
+version = "0.1.0"
+description = "Hierarchical variable clustering from a correlation matrix"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "jupyter>=1.1.1",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.17.1",
+]
