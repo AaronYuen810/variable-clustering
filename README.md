@@ -69,9 +69,27 @@ An *n × n* numeric matrix. The parser tries several CSV layouts and uses the fi
 
 All values must be numeric; NaNs are rejected.
 
+Example `correlation.csv`:
+
+```csv
+1.0,0.8,0.2
+0.8,1.0,0.3
+0.2,0.3,1.0
+```
+
 ### Feature names (`--features`)
 
 Plain text, one feature name per non-empty line. Whitespace is stripped. The number of names must match the matrix dimension *n*.
+
+Example `feature_names.txt`:
+
+```text
+feature_a
+feature_b
+feature_c
+```
+
+Matrix rows and columns correspond to feature names in the same order.
 
 ## Output format
 
